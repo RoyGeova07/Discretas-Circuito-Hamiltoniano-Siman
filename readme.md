@@ -1,5 +1,24 @@
 # Matematicas Discretas - Circuitos Hamiltonianos — Farmacias Simán SPS
 
+
+
+# Integrantes 
+[Roy Umaña](https://github.com/RoyGeova07)
+
+
+[Sofia Castelar](https://github.com/Scastelar)
+
+
+Cesar Cedillos
+
+
+Gabriel Galvan
+
+
+Claudia Gradiz
+
+---
+
 Resumen de qué hace `farmacias_siman_hamiltoniano.ipynb` con el archivo
 `Datos_SucursalesSimán.xlsx`.
 
